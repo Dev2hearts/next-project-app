@@ -4,7 +4,6 @@ import { DATABASE_ID, TOKEN } from '@/config';
 import Head from 'next/head';
 
 const Projects = ({ projects }: any) => {
-  console.log(projects);
   return (
     <Layout>
       <div className="flex flex-col items-center justify-center min-h-screen px-3 mb-10">
@@ -61,6 +60,13 @@ export async function getStaticProps() {
   // .then(response => console.log(response))
   // .catch(err => console.log(err));
   const projects = await res.json();
+
+  // 실패 원인이 Vercel 로그에 남도록 한다. 이때 화면은 마지막 정상 버전을 유지한다.
+  if (!res.ok) {
+    throw new Error(
+      `Notion API ${res.status} ${projects.code}: ${projects.message}`,
+    );
+  }
 
   return {
     props: { projects },
