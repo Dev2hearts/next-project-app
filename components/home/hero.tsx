@@ -16,20 +16,20 @@ const Hero = () => {
             최근에는 운영 중인 서비스의 백엔드를 Spring Boot와 MySQL로 이전하고,
             Google Cloud에 배포했습니다.
           </p>
-          <ul className="space-y-2">
-            <li>
+          <div className="space-y-2">
+            <p>
               <strong>Frontend</strong> : React, Next.js, TypeScript로 화면을
               만들고 소셜 로그인, 상품 관리, 검색 기능을 구현했습니다.
-            </li>
-            <li>
+            </p>
+            <p>
               <strong>Backend</strong> : Java와 Spring Boot로 API를 개발하고 JWT
               인증, 데이터 구조 설계, 조회 성능 개선을 다뤘습니다.
-            </li>
-            <li>
+            </p>
+            <p>
               <strong>Infra</strong> : Google Cloud에 서버와 데이터베이스를
               구성하고 도메인, HTTPS, 자동 백업까지 연결했습니다.
-            </li>
-          </ul>
+            </p>
+          </div>
           <p>
             화면과 서버를 모두 다뤄 본 경험을 바탕으로, API를 만들 때도 화면에서
             어떻게 쓰일지 함께 생각합니다. 백엔드 이전 작업에서는 자동 테스트를
