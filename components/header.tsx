@@ -31,7 +31,7 @@ const Header = () => {
           <Link href="/projects" className="mr-5 hover:text-gray-900">
             Projects
           </Link>
-          <Link href="https://www.notion.so/dev2hearts/08a88805f39f47e7b13e77190d0a69c4" className="mr-5 hover:text-gray-900" target='_blank'>
+          <Link href="https://www.notion.so/dev2hearts/440843a50a5e817183c1c9fd2aae24dd" className="mr-5 hover:text-gray-900" target='_blank'>
            About me
           </Link>
         </nav>
